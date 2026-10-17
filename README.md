@@ -29,15 +29,15 @@
 
 | リポジトリ | なにこれ | Latest |
 | --- | --- | --- |
-| [gacho](https://github.com/yoshitaka-k/gacho) | Gacho（画帳）、CBZビューアツール | [![latest](https://img.shields.io/github/v/release/yoshitaka-k/gacho?label=)](https://github.com/yoshitaka-k/gacho/releases/latest) |
 | [keiga](https://github.com/yoshitaka-k/keiga) | Keiga（軽画）、画像を最適化するツール  | [![latest](https://img.shields.io/github/v/release/yoshitaka-k/keiga?label=)](https://github.com/yoshitaka-k/keiga/releases/latest) |
+| [gacho](https://github.com/yoshitaka-k/gacho) | Gacho（画帳）、CBZビューアツール | [![latest](https://img.shields.io/github/v/release/yoshitaka-k/gacho?label=)](https://github.com/yoshitaka-k/gacho/releases/latest) |
 | [sunga](https://github.com/yoshitaka-k/sunga) | Sunga（寸画）、画像をリサイズするツール  |  |
 
 ### シミュレーション
 | リポジトリ | なにこれ | Latest |
 | --- | --- | --- |
-| [game_of_life](https://github.com/yoshitaka-k/game_of_life) | egui / eframe で作ったライフゲーム | [![latest](https://img.shields.io/github/v/release/yoshitaka-k/game_of_life?label=)](https://github.com/yoshitaka-k/game_of_life/releases/latest) |
 | [tbh_skill_simulator](https://github.com/yoshitaka-k/tbh_skill_simulator) | TaskBarHer のスキルシミュレータ | [![latest](https://img.shields.io/github/v/release/yoshitaka-k/tbh_skill_simulator?label=)](https://github.com/yoshitaka-k/tbh_skill_simulator/releases/latest) |
+| [game_of_life](https://github.com/yoshitaka-k/game_of_life) | egui / eframe で作ったライフゲーム | [![latest](https://img.shields.io/github/v/release/yoshitaka-k/game_of_life?label=)](https://github.com/yoshitaka-k/game_of_life/releases/latest) |
 
 ### トランプゲーム（Rust / ターミナル）
 
@@ -55,9 +55,9 @@
 
 | リポジトリ | なにこれ |
 | --- | --- |
+| [digimon-up-eawse](https://github.com/yoshitaka-k/digimon-up-eawse) | 瞬間記憶力が雑魚なので作ったデジモン用メモ |
 | [feoe-zero](https://github.com/yoshitaka-k/feoe-zero) | 天外魔境 ZERO の情報サイト（Deno の勉強がてら） |
 | [dq6-note](https://github.com/yoshitaka-k/dq6-note) | ドラゴンクエスト VI の自分用メモ |
-| [digimon-up-eawse](https://github.com/yoshitaka-k/digimon-up-eawse) | 瞬間記憶力が雑魚なので作ったデジモン用メモ |
 
 ---
 
