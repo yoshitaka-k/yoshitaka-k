@@ -31,7 +31,7 @@
 | --- | --- | --- |
 | [keiga](https://github.com/yoshitaka-k/keiga) | Keiga（軽画）、画像を最適化するツール  | [![latest](https://img.shields.io/github/v/release/yoshitaka-k/keiga?label=)](https://github.com/yoshitaka-k/keiga/releases/latest) |
 | [gacho](https://github.com/yoshitaka-k/gacho) | Gacho（画帳）、CBZビューアツール | [![latest](https://img.shields.io/github/v/release/yoshitaka-k/gacho?label=)](https://github.com/yoshitaka-k/gacho/releases/latest) |
-| [sunga](https://github.com/yoshitaka-k/sunga) | Sunga（寸画）、画像をリサイズするツール  |  |
+| [sunga](https://github.com/yoshitaka-k/sunga) | Sunga（寸画）、画像をリサイズするツール  | [![latest](https://img.shields.io/github/v/release/yoshitaka-k/sunga?label=)](https://github.com/yoshitaka-k/sunga/releases/latest) |
 
 ### シミュレーション
 | リポジトリ | なにこれ | Latest |
